@@ -1,0 +1,26 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "The Witcher 3: Wild Hunt",
+      "platform": "PC",
+      "release_year": 2015,
+      "genres": ["RPG", "Fantasy", "Open world"]
+    },
+    {
+      "id": 2,
+      "title": "God of War Ragnarök",
+      "platform": "PS5",
+      "release_year": 2022,
+      "genres": ["Action", "Adventure", "Mythology"]
+    },
+    {
+      "id": 3,
+      "title": "Halo Infinite",
+      "platform": "Xbox Series X",
+      "release_year": 2021,
+      "genres": ["Shooter", "Sci-Fi"]
+    }
+  ],
+  "next_id": 4
+}
